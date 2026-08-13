@@ -1,6 +1,6 @@
 ## Hi there 👋
 # 💫 About Me:
-🎓 3rd Year B.Tech Student in Computer Science & Engineering<br>🚀 Software Development Enthusiast<br><br>💡 Skilled in MERN Stack Development (MongoDB, Express.js, React, Node.js), Java, and Data Structures & Algorithms<br>🛠️ Experienced in building responsive web applications and solving algorithmic problems<br><br>🤖 Currently exploring the AI domain and curious about how intelligent systems enhance real-world applications<br>📚 Quick learner with a strong problem-solving mindset and a passion for adapting to new technologies & frameworks<br><br>🌱 Always eager to learn, build, and improve<br>🎯 Looking to contribute to real-world projects, collaborate with developers, and continuously upskill
+🎓 final Year B.Tech Student in Computer Science & Engineering<br>🚀 Software Development Enthusiast<br><br>💡 Skilled in MERN Stack Development (MongoDB, Express.js, React, Node.js), Java, and Data Structures & Algorithms<br>🛠️ Experienced in building responsive web applications and solving algorithmic problems<br><br>🤖 Currently exploring the AI domain and curious about how intelligent systems enhance real-world applications<br>📚 Quick learner with a strong problem-solving mindset and a passion for adapting to new technologies & frameworks<br><br>🌱 Always eager to learn, build, and improve<br>🎯 Looking to contribute to real-world projects, collaborate with developers, and continuously upskill
 
 
 ## 🌐 Socials:
